@@ -24,7 +24,7 @@
     <nav id="menu">
       <a href="#about">About Me</a>
       <a href="#education">Education</a>
-      <a href="#project">Academic Project</a>
+      <a href="#project">Data Analyst Project</a>
       <a href="#internship">Internship</a>
       <a href="#organization">Organization</a>
       <a href="#skills">Skills</a>
@@ -109,8 +109,65 @@ learn and contribute as a Data Analyst.</p>
 
 <!-- ACADEMIC PROJECT -->
 <section class="sec" id="project">
-  <div class="band"><h2>Academic Project</h2></div>
+  <div class="band"><h2>Data Analyst Project</h2></div>
   <div class="wrap">
+    <p class="context reveal">Perfume Sales Analysis – KarirNex Data Analyst Bootcamp</p>
+    <div class="da-intro reveal">
+      <p>A mini project on 10,000 perfume sales transactions (dummy data), from raw spreadsheet to business recommendation.</p>
+      <p class="tags"><span>Excel</span><span>SQL (BigQuery)</span><span>Python</span><span>Looker Studio</span></p>
+    </div>
+    <ul class="da-kpis reveal">
+      <li><b>Rp9.17 B</b><span>Gross sales</span></li>
+      <li><b>Rp8.39 B</b><span>Net sales</span></li>
+      <li><b>Rp914 K</b><span>Average order value</span></li>
+      <li><b>33.85%</b><span>Net sales from the offline store, the top channel</span></li>
+    </ul>
+    <div class="da-tasks">
+      <article class="da-task reveal">
+        <button type="button" class="da-shot da-zoom"><img src="assets/da-task-excel.jpg" alt="Excel PivotTable of orders by status" loading="lazy"></button>
+        <div class="da-body">
+          <span class="da-step">Task 1 · Excel</span>
+          <h4>PivotTable Analysis</h4>
+          <p>Answered 5 business questions on net sales, average order value, gender, product type, and sales channel.</p>
+          <a class="tag" href="https://docs.google.com/spreadsheets/d/1foGFCZawtjxTwO2qTbpHjXUWow_SbFcc/edit?usp=sharing" target="_blank" rel="noopener">Open spreadsheet ↗</a>
+        </div>
+      </article>
+      <article class="da-task reveal">
+        <button type="button" class="da-shot da-zoom"><img src="assets/da-task-sql.jpg" alt="BigQuery result of average transaction value per channel" loading="lazy"></button>
+        <div class="da-body">
+          <span class="da-step">Task 2 · BigQuery</span>
+          <h4>SQL Queries</h4>
+          <p>Wrote queries for 10 business questions on brands, scents, channels, and price segments.</p>
+          <a class="tag" href="https://console.cloud.google.com/bigquery?sq=437465507162:f24acf8e746844df9d9ffdd4dc09868a" target="_blank" rel="noopener">Open query ↗</a>
+        </div>
+      </article>
+      <article class="da-task reveal">
+        <button type="button" class="da-shot da-zoom"><img src="assets/da-task-python.jpg" alt="Python bar chart of the top 10 brands by revenue" loading="lazy"></button>
+        <div class="da-body">
+          <span class="da-step">Task 3 · Python</span>
+          <h4>Data Cleaning</h4>
+          <p>Checked missing values and duplicates in Google Colab, then ranked the top 10 brands by revenue.</p>
+          <a class="tag" href="https://colab.research.google.com/drive/1wTecrWzeYp58Rbb_iTlBdLnSzQhjyQ1O" target="_blank" rel="noopener">Open notebook ↗</a>
+        </div>
+      </article>
+      <article class="da-task reveal">
+        <button type="button" class="da-shot da-zoom"><img src="assets/da-task-looker.jpg" alt="Brief for the payday promo evaluation" loading="lazy"></button>
+        <div class="da-body">
+          <span class="da-step">Task 4 · Looker Studio</span>
+          <h4>Sales Dashboard</h4>
+          <p>Built a two-page dashboard and evaluated whether the payday promo on Live Toktok really works.</p>
+          <a class="tag" href="https://datastudio.google.com/reporting/b630d777-e811-468b-9f30-f424f6015c4f" target="_blank" rel="noopener">Open dashboard ↗</a>
+        </div>
+      </article>
+    </div>
+    <div class="da-boards">
+      <figure class="reveal zoom"><button type="button" class="da-zoom"><img src="assets/da-overview.jpg" alt="Sales Overview dashboard" loading="lazy"></button><figcaption>Page 1: Sales Overview</figcaption></figure>
+      <figure class="reveal zoom"><button type="button" class="da-zoom"><img src="assets/da-payday.jpg" alt="Payday Promo Evaluation dashboard" loading="lazy"></button><figcaption>Page 2: Payday Promo Evaluation</figcaption></figure>
+    </div>
+    <div class="da-reco reveal">
+      <h4>Recommendation: keep the payday promo</h4>
+      <p>On the 25th, Live Toktok gets about 5x more orders and over 4x higher daily sales than on other days.</p>
+    </div>
     <p class="context reveal">Business Performance Dashboards – ATM Repair Center Analytics</p>
     <article class="dash reveal">
       <figure class="zoom"><img src="assets/s4-21-image-0.jpg" alt="Repair Center Overview dashboard" loading="lazy"></figure>
@@ -360,6 +417,11 @@ document.querySelectorAll('[data-gallery]').forEach(function(g){
     });
   });
 })();
+</script>
+<script>
+document.querySelectorAll('.da-zoom').forEach(function(b){
+  b.addEventListener('click',function(){var lb=document.getElementById('lb');lb.querySelector('img').src=b.querySelector('img').src;lb.hidden=false;});
+});
 </script>
 <script src="script.js"></script>
 </body>
